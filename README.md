@@ -1,10 +1,15 @@
 # muLe - ZMK Split Keyboard
 muLeはMX/Choc両対応、16通りの組み合わせで使用できる分割無線キーボードです。  
 左右それぞれを自由に組み合わせ、全16通りのレイアウトに対応します。  
- - 25 keys ![](images/keyboard-layout-25.jpg)
- - 21 keys ![](images/keyboard-layout-21.jpg)
- - 19 keys with module ![](images/keyboard-layout-19.jpg)
- - 18 keys with module ![](images/keyboard-layout-18.jpg)
+
+ - 25 keys  
+![](images/keyboard-layout-25.jpg)
+ - 21 keys  
+![](images/keyboard-layout-21.jpg)
+ - 19 keys with module  
+![](images/keyboard-layout-19.jpg)
+ - 18 keys with module  
+![](images/keyboard-layout-18.jpg)
 
 ## 必要部品
 部品|必要数
